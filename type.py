@@ -1,3 +1,5 @@
+#tem o objetivo de identificar o tipo do dado
+
 texto = 'Oi, sou uma string'
 idade = 33
 valor = 33.45
